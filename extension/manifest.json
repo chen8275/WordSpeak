@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "WordSpeak",
+  "version": "1.0.0",
+  "description": "划词翻译 + 朗读",
+  "permissions": ["activeTab", "storage"],
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "css": []
+  }],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "commands": {
+    "translate": {
+      "suggested_key": "Ctrl+Shift+T",
+      "description": "翻译选中内容"
+    }
+  }
+}

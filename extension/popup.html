@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font-family: sans-serif; width: 280px; padding: 12px; margin: 0; }
+    h2 { font-size: 14px; margin: 0 0 10px; }
+    label { display: block; font-size: 12px; margin-bottom: 2px; color: #555; }
+    input { width: 100%; box-sizing: border-box; margin-bottom: 8px; padding: 6px; font-size: 13px; }
+    button { width: 100%; padding: 8px; background: #4a90d9; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 13px; }
+    button:hover { background: #357ab8; }
+    .msg { font-size: 11px; margin-top: 6px; color: #666; }
+    .saved { color: #2a7a2a; }
+  </style>
+</head>
+<body>
+  <h2>WordSpeak 设置</h2>
+  <label>Azure Translator Key</label>
+  <input id="apiKey" type="password" placeholder="xxxxxxxxxxxxxxxx">
+  <label>Azure Region</label>
+  <input id="region" type="text" placeholder="eastus">
+  <button id="saveBtn">保存</button>
+  <div id="msg" class="msg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
