@@ -145,4 +145,16 @@
   document.addEventListener('mousedown', (e) => {
     if (panel && !panel.contains(e.target)) removePanel();
   });
+
+  chrome.commands.onCommand.addListener((cmd) => {
+    if (cmd === 'translate') {
+      const sel = window.getSelection().toString().trim();
+      if (sel) {
+        clearTimeout(debounceTimer);
+        const range = window.getSelection().getRangeAt(0);
+        const rect = range.getBoundingClientRect();
+        createPanel(sel, rect.right + 10, rect.top);
+      }
+    }
+  });
 })();
